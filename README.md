@@ -82,6 +82,22 @@ Figure 20(b) Precision, seed 8: the screen's finding was the first 10 Bispectrum
 <tr><td>50</td><td>0.95227</td><td>0.95223</td><td>0.89404</td><td>0.89402</td><td>0.87040</td><td>0.87036</td><td>0.89578</td><td>0.89575</td><td>0.96339</td><td>0.96338</td></tr>
 </table>
 
+## Figure overlays
+
+Each overlay shows Figure 20 of the article as published (left) and with markers added (right): a red ring around every published dot that `replay.py` reproduces, a black `+` at the generated value (at the dot's own x position), and a label with each group's stream positions and constants; a grey ring would mark a dot that is not reproduced (none here). The two close-ups show that the `+` sit at the centre of their rings.
+
+![Figure 20: 1000 of 1000 points reproduced](overlays/figure_20_overlay.png)
+
+Figure 20 of Wang et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 20(b) Bispectrum close-up: 50 of 50 points reproduced](overlays/figure_20_zoom_b_bispectrum.png)
+
+Figure 20(b), Bispectrum dots, of Wang et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 20(b) STFT close-up: 50 of 50 points reproduced](overlays/figure_20_zoom_b_stft.png)
+
+Figure 20(b), STFT dots, of Wang et al. 2025 (CC BY 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Dots per group.** Every one of the 20 groups has 50 dots; the text says "conducted 100 tests on the test set".
@@ -161,6 +177,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated and difference per dot |
 | `checks.py` | the supporting observations |
 | `scan_pdf.py`, `screen/scan_pdf_output.txt` | the Figure 16 search |
+| `make_overlays.py`, `overlays/` | draws the figure overlays (PyMuPDF, matplotlib; reads `compare.csv`, `figure_points.csv` and the PDF in `sources/`) |
 | `readme_tables.py` | builds the table above from `compare.csv` |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
 
@@ -170,6 +187,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 octave --no-gui --quiet replay.m
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```

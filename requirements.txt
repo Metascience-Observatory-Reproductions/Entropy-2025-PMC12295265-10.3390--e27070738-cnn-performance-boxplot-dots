@@ -1,3 +1,4 @@
 numpy
-# optional, only for extract_points.py and scan_pdf.py (they read the article PDF in sources/):
-# pymupdf
+pymupdf
+matplotlib
+# pymupdf is needed only for extract_points.py, scan_pdf.py and make_overlays.py (they read the article PDF in sources/); matplotlib only for make_overlays.py
