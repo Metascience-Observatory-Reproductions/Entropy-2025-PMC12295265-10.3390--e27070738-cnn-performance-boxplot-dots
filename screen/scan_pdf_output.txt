@@ -1,0 +1,7 @@
+20 groups of [50] dots read from page 15
+  (a) Accuracy: mean of the dots RIB 0.8126, AIB 0.8085, CIB 0.7872, SIB 0.8595, DBIB 0.9090
+  (b) Precision: mean of the dots RIB 0.8076, AIB 0.7785, CIB 0.8001, SIB 0.8103, DBIB 0.8889
+  (c) Recall: mean of the dots RIB 0.8231, AIB 0.8385, CIB 0.8517, SIB 0.8190, DBIB 0.9188
+  (d) F1: mean of the dots RIB 0.8164, AIB 0.8083, CIB 0.8415, SIB 0.8118, DBIB 0.9093
+  Figure 17 confusion matrix of CNN-DBIB (page 15): TN 236, FP 14, FN 12, TP 238 -> accuracy 0.948, precision 0.944, recall 0.952
+searched rand and numpy normals, seeds 0-299, any position of the first 1,000 draws, and MATLAB randn, seeds 0-24, any position of the first 600 draws, for runs of 6 consecutive dots on a line within 0.06 pt: 0 hits

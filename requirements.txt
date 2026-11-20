@@ -1,0 +1,3 @@
+numpy
+# optional, only for extract_points.py and scan_pdf.py (they read the article PDF in sources/):
+# pymupdf
